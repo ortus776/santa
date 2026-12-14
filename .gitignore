@@ -1,0 +1,17 @@
+# C++ build artifacts
+build/
+*.exe
+*.obj
+*.pdb
+
+# Python & Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Raw intermediate experiment CSVs (keep results/figures/ and summary tables)
+results/bench/
+results/santa/
+results/live/
+results/crosscheck_pairs.csv
